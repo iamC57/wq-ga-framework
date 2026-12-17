@@ -1,0 +1,54 @@
+[
+ {
+  "id": "operating_income",
+  "alphaCount": 60000
+ },
+ {
+  "id": "fn_liab_fair_val_l1_a",
+  "alphaCount": 20000
+ },
+ {
+  "id": "est_eps",
+  "alphaCount": 10000
+ },
+ {
+  "id": "liabilities",
+  "alphaCount": 30000
+ },
+ {
+  "id": "cap",
+  "alphaCount": 400000
+ },
+ {
+  "id": "close",
+  "alphaCount": 400000
+ },
+ {
+  "id": "equity",
+  "alphaCount": 300000
+ },
+ {
+  "id": "assets",
+  "alphaCount": 300000
+ },
+ {
+  "id": "sales",
+  "alphaCount": 300000
+ },
+ {
+  "id": "industry",
+  "alphaCount": 200000
+ },
+ {
+  "id": "sector",
+  "alphaCount": 200000
+ },
+ {
+  "id": "subindustry",
+  "alphaCount": 200000
+ },
+ {
+  "id": "market",
+  "alphaCount": 200000
+ }
+]
